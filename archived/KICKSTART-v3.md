@@ -1,4 +1,4 @@
-# KICKSTART.md — Project Governance Startup Kit v3.0
+# KICKSTART.md — Project Governance Startup Kit v3.0 (SUPERSEDED by v4)
 
 ## What's New in v3
 
